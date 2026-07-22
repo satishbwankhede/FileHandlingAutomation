@@ -10,7 +10,7 @@ public class ExcelFileCreate {
 	public static void main(String[] args) throws IOException 
 	{
 		XSSFWorkbook wb=new XSSFWorkbook();
-		FileOutputStream s=new FileOutputStream("C:\\Auto-Testing\\Workspace\\FileHandlingOutput\\NewExcel.xlsx");
+		FileOutputStream s=new FileOutputStream("C:\\Auto-Testing\\GitHub Repository\\3_DataDriven_KeyDriven_Framework\\src\\test\\resources\\NewExcel.xlsx");
 		
 		XSSFSheet  ss=wb.createSheet("Profile");
 		

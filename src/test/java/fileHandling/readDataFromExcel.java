@@ -13,7 +13,7 @@ public class readDataFromExcel
 	public static void main(String[] args) throws IOException 
 	{
 		
-		String filepath="C:\\\\Auto-Testing\\\\Workspace\\\\FileHandlingOutput\\\\NewExcel.xlsx";								//Location Assign Variable
+		String filepath="C:\\Auto-Testing\\GitHub Repository\\3_DataDriven_KeyDriven_Framework\\src\\test\\resources\\NewExcel.xlsx";								//Location Assign Variable
 		FileInputStream inputstream=new FileInputStream(filepath);										//Location Provide
 		XSSFWorkbook workbook=new XSSFWorkbook(inputstream);											//Get Workbook----- Location
 		XSSFSheet sheet=workbook.getSheetAt(0);															//Get Sheet -----Workbook-----Sheet pick based on index place value 
